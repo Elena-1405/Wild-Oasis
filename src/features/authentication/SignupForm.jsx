@@ -53,8 +53,8 @@ function SignupForm() {
           {...register('password', {
             required: 'This field is required',
             minLength: {
-              value: 8,
-              message: 'Password should be 8 characters minimun',
+              value: 7,
+              message: 'Password should be 7 characters minimun',
             },
           })}
         />
